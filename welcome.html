@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+    <style>
+          
+        body {
+            font-family: Arial, sans-serif;
+            color: white;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background-image: url('TOXIC PF.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-size: 100% 100%;
+        }
+
+        h1 {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            text-align: center;
+            background-color: #7494ed; /* Transparent black background */
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 600px;
+        }
+
+        select, button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to the Product Toxicity Calculator</h1>
+
+        <label for="product-name">Select Product Name:</label><br>
+        <select id="product-name">
+            <option value="product1">Cleaning Spray</option>
+            <option value="product2">Shampoo</option>
+            <option value="product3">Hair Gel</option>
+        </select><br>
+
+        <label for="product-brand">Select Product Brand:</label><br>
+        <select id="product-brand">
+            <option value="brandA">Colin</option>
+            <option value="brandB">Chik</option>
+            <option value="brandC">Garnier</option>
+        </select><br>
+
+        <button onclick="calculateToxicity()">Calculate Toxicity</button>
+    </div>
+
+    <script>
+        function calculateToxicity() {
+            // This function would contain the logic to calculate toxicity.
+            // For now, just alerting the selected product and brand.
+
+            var productName = document.getElementById("product-name").value;
+            var productBrand = document.getElementById("product-brand").value;
+
+            alert("Calculating toxicity for " + productName + " by " + productBrand);
+        }
+    </script>
+
+</body>
+</html>

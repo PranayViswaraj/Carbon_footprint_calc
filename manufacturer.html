@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manufacturer Details</title>
+    <link rel="stylesheet" href="1style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Manufacturer & Product Details</h1>
+        <form id="manufacturer-form">
+            <fieldset>
+                <legend>Manufacturer Details</legend>
+                <label for="manufacturer-name">Manufacturer Name:</label>
+                <input type="text" id="manufacturer-name" name="manufacturer-name" required>
+
+                <label for="manufacturer-address">Manufacturer Address:</label>
+                <input type="text" id="manufacturer-address" name="manufacturer-address" required>
+
+                <label for="contact-number">Contact Number:</label>
+                <input type="text" id="contact-number" name="contact-number" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Product Details</legend>
+                <label for="product-name">Product Name:</label>
+                <input type="text" id="product-name" name="product-name" required>
+
+                <label for="product-concentration">Product Concentration (%):</label>
+                <input type="number" id="product-concentration" name="product-concentration" min="0" max="100" required>
+            </fieldset>
+
+            <button type="button" id="evaluate-btn" onclick="evaluateToxicity()">Evaluate Toxicity</button>
+        </form>
+
+        <div id="toxicity-result" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

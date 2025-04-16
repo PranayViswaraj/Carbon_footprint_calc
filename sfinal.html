@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Toxin Footprint</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+        }
+        .product-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .product-header h1 {
+            font-size: 36px;
+            color: #333;
+        }
+        .product-header h3 {
+            color: #777;
+            font-size: 18px;
+        }
+        .details, .toxicity {
+            margin: 20px 0;
+        }
+        .toxicity-score {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d9534f; /* Red for danger */
+        }
+        .danger {
+            color: #d9534f;
+            font-weight: bold;
+        }
+        .element {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f1f1;
+        }
+        .highlight {
+            color: #d9534f; /* Highlight most toxic element */
+        }
+        .refurbish {
+            color: #d9534f;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="product-header">
+            <h1>Cleaning Spray</h1>
+            <h3>Manufactured by Colin</h3>
+        </div>
+
+        <div class="details">
+            <h3>Product Details:</h3>
+            <table>
+                <tr>
+                    <th>Ingredient</th>
+                    <th>Concentration</th>
+                </tr>
+                <tr>
+                    <td>Water</td>
+                    <td>~888g (88.8%)</td>
+                </tr>
+                <tr>
+                    <td>Ethanol</td>
+                    <td>10% (100g)</td>
+                </tr>
+                <tr>
+                    <td>Fragrance</td>
+                    <td>0.5% (5g)</td>
+                </tr>
+                <tr>
+                    <td>Sodium Lauryl Sulfate (SLS)</td>
+                    <td>1% (10g)</td>
+                </tr>
+                <tr>
+                    <td>Methylisothiazolinone</td>
+                    <td>0.01% (0.1g)</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="toxicity">
+            <h3>Toxicity Assessment:</h3>
+            <p><span class="toxicity-score">Toxin Score: 34.28</span></p>
+            <p class="danger">This product is unsafe to use and requires refurbishment.</p>
+            <p>The most toxic element: <span class="highlight">Methylisothiazolinone</span>.</p>
+        </div>
+
+        <div class="refurbish">
+            <p>Please review and reformulate the product to ensure safety.</p>
+        </div>
+    </div>
+
+</body>
+</html>
